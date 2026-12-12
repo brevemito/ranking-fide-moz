@@ -1,16 +1,21 @@
 {
+ "versao": 2,
  "lista": "DEC26",
  "lista_nome": "Dezembro de 2026",
  "gerado": "2026-12-12",
  "fonte": "FIDE, lista oficial de ratings de xadrez clássico",
  "total_activos": 93,
+ "total_femininos": 25,
+ "total_titulados": 14,
+ "media_top10": 2028,
+ "juniores_desde": 2006,
  "absoluto": [
   {
    "id": "14800098",
    "nome": "Donaldo Paiva",
    "titulo": "FM",
    "rating": 2235,
-   "variacao": null,
+   "variacao": 17,
    "nasc": "1991"
   },
   {
@@ -18,7 +23,7 @@
    "nome": "Ivan Andrade",
    "titulo": "FM",
    "rating": 2114,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1982"
   },
   {
@@ -26,7 +31,7 @@
    "nome": "João Farisse",
    "titulo": "CM",
    "rating": 2090,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2004"
   },
   {
@@ -34,7 +39,7 @@
    "nome": "Hamid Harmon Gulamo Jamal",
    "titulo": "CM",
    "rating": 2044,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1999"
   },
   {
@@ -42,7 +47,7 @@
    "nome": "Pedro Lucas Chambule",
    "titulo": "CM",
    "rating": 1981,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1972"
   },
   {
@@ -50,7 +55,7 @@
    "nome": "Augusto Raul Paulino Junior",
    "titulo": "",
    "rating": 1978,
-   "variacao": null,
+   "variacao": 13,
    "nasc": "2003"
   },
   {
@@ -58,7 +63,7 @@
    "nome": "Celso André Manjate",
    "titulo": "",
    "rating": 1972,
-   "variacao": null,
+   "variacao": -1,
    "nasc": "2001"
   },
   {
@@ -66,7 +71,7 @@
    "nome": "Vasco Mateus Felizardo Viageiro",
    "titulo": "",
    "rating": 1965,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2003"
   },
   {
@@ -74,7 +79,7 @@
    "nome": "Persson Abrantes",
    "titulo": "CM",
    "rating": 1964,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1990"
   },
   {
@@ -82,7 +87,7 @@
    "nome": "Wilton Inácio Calicoca",
    "titulo": "FM",
    "rating": 1937,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1984"
   }
  ],
@@ -92,7 +97,7 @@
    "nome": "Vânia Fausto Da T. Vilhete",
    "titulo": "WIM",
    "rating": 1856,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1985"
   },
   {
@@ -100,7 +105,7 @@
    "nome": "Cheila André Sitoe",
    "titulo": "WCM",
    "rating": 1808,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1999"
   },
   {
@@ -108,7 +113,7 @@
    "nome": "Neusa Aridas De Castro",
    "titulo": "WCM",
    "rating": 1694,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1995"
   },
   {
@@ -116,7 +121,7 @@
    "nome": "Nuzela Zacarias Musindo Farnela",
    "titulo": "WCM",
    "rating": 1657,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "1998"
   },
   {
@@ -124,7 +129,7 @@
    "nome": "Chineva Rufino Sandramo",
    "titulo": "WCM",
    "rating": 1622,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2007"
   }
  ],
@@ -134,7 +139,7 @@
    "nome": "Manuel Domingos Macamo Junior",
    "titulo": "",
    "rating": 1883,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2007"
   },
   {
@@ -142,7 +147,7 @@
    "nome": "Galilei Carquete",
    "titulo": "",
    "rating": 1853,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2006"
   },
   {
@@ -150,7 +155,7 @@
    "nome": "Everton Lazio Agostinho",
    "titulo": "",
    "rating": 1776,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2008"
   },
   {
@@ -158,7 +163,7 @@
    "nome": "Remígio Enoque Cossa",
    "titulo": "",
    "rating": 1767,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2006"
   },
   {
@@ -166,8 +171,889 @@
    "nome": "Gustavo Gomes Mateus",
    "titulo": "",
    "rating": 1708,
-   "variacao": null,
+   "variacao": 0,
    "nasc": "2012"
+  }
+ ],
+ "subidas": [
+  {
+   "id": "14800020",
+   "nome": "Gil Filipe Manjate",
+   "titulo": "",
+   "rating": 1600,
+   "variacao": 41,
+   "nasc": "1986"
+  },
+  {
+   "id": "14807564",
+   "nome": "Lídia José Sozinho",
+   "titulo": "",
+   "rating": 1598,
+   "variacao": 40,
+   "nasc": "2003"
+  },
+  {
+   "id": "14800098",
+   "nome": "Donaldo Paiva",
+   "titulo": "FM",
+   "rating": 2235,
+   "variacao": 17,
+   "nasc": "1991"
+  },
+  {
+   "id": "14802228",
+   "nome": "Augusto Elídio Cumbane",
+   "titulo": "",
+   "rating": 1719,
+   "variacao": 14,
+   "nasc": "2001"
+  },
+  {
+   "id": "14805529",
+   "nome": "Augusto Raul Paulino Junior",
+   "titulo": "",
+   "rating": 1978,
+   "variacao": 13,
+   "nasc": "2003"
+  }
+ ],
+ "completo": [
+  {
+   "id": "14800098",
+   "nome": "Donaldo Paiva",
+   "titulo": "FM",
+   "rating": 2235,
+   "variacao": 17,
+   "nasc": "1991",
+   "sexo": "M"
+  },
+  {
+   "id": "14800039",
+   "nome": "Ivan Andrade",
+   "titulo": "FM",
+   "rating": 2114,
+   "variacao": 0,
+   "nasc": "1982",
+   "sexo": "M"
+  },
+  {
+   "id": "14800730",
+   "nome": "João Farisse",
+   "titulo": "CM",
+   "rating": 2090,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "M"
+  },
+  {
+   "id": "14801221",
+   "nome": "Hamid Harmon Gulamo Jamal",
+   "titulo": "CM",
+   "rating": 2044,
+   "variacao": 0,
+   "nasc": "1999",
+   "sexo": "M"
+  },
+  {
+   "id": "14800012",
+   "nome": "Pedro Lucas Chambule",
+   "titulo": "CM",
+   "rating": 1981,
+   "variacao": 0,
+   "nasc": "1972",
+   "sexo": "M"
+  },
+  {
+   "id": "14805529",
+   "nome": "Augusto Raul Paulino Junior",
+   "titulo": "",
+   "rating": 1978,
+   "variacao": 13,
+   "nasc": "2003",
+   "sexo": "M"
+  },
+  {
+   "id": "14800802",
+   "nome": "Celso André Manjate",
+   "titulo": "",
+   "rating": 1972,
+   "variacao": -1,
+   "nasc": "2001",
+   "sexo": "M"
+  },
+  {
+   "id": "14800403",
+   "nome": "Vasco Mateus Felizardo Viageiro",
+   "titulo": "",
+   "rating": 1965,
+   "variacao": 0,
+   "nasc": "2003",
+   "sexo": "M"
+  },
+  {
+   "id": "14800063",
+   "nome": "Persson Abrantes",
+   "titulo": "CM",
+   "rating": 1964,
+   "variacao": 0,
+   "nasc": "1990",
+   "sexo": "M"
+  },
+  {
+   "id": "14800268",
+   "nome": "Wilton Inácio Calicoca",
+   "titulo": "FM",
+   "rating": 1937,
+   "variacao": 0,
+   "nasc": "1984",
+   "sexo": "M"
+  },
+  {
+   "id": "14801302",
+   "nome": "Lourenço Napoleão",
+   "titulo": "CM",
+   "rating": 1935,
+   "variacao": 0,
+   "nasc": "1995",
+   "sexo": "M"
+  },
+  {
+   "id": "14800276",
+   "nome": "Ilídio Alberto Chunguane",
+   "titulo": "CM",
+   "rating": 1934,
+   "variacao": 0,
+   "nasc": "1976",
+   "sexo": "M"
+  },
+  {
+   "id": "14800500",
+   "nome": "Izdine Gafar",
+   "titulo": "",
+   "rating": 1932,
+   "variacao": 0,
+   "nasc": "1993",
+   "sexo": "M"
+  },
+  {
+   "id": "14801434",
+   "nome": "Gerson Mariano",
+   "titulo": "",
+   "rating": 1901,
+   "variacao": 0,
+   "nasc": "1989",
+   "sexo": "M"
+  },
+  {
+   "id": "14803291",
+   "nome": "Alberto Ananias Pambo",
+   "titulo": "",
+   "rating": 1896,
+   "variacao": 0,
+   "nasc": "2005",
+   "sexo": "M"
+  },
+  {
+   "id": "14800284",
+   "nome": "Avertino Sande",
+   "titulo": "",
+   "rating": 1896,
+   "variacao": 0,
+   "nasc": "1994",
+   "sexo": "M"
+  },
+  {
+   "id": "14809478",
+   "nome": "Manuel Domingos Macamo Junior",
+   "titulo": "",
+   "rating": 1883,
+   "variacao": 0,
+   "nasc": "2007",
+   "sexo": "M"
+  },
+  {
+   "id": "14806339",
+   "nome": "João Rubene Guambe",
+   "titulo": "",
+   "rating": 1878,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "M"
+  },
+  {
+   "id": "14803658",
+   "nome": "Egidio Inocencio Junior",
+   "titulo": "",
+   "rating": 1876,
+   "variacao": null,
+   "nasc": "2003",
+   "sexo": "M"
+  },
+  {
+   "id": "14800764",
+   "nome": "Rafael Bernardo Chirindza",
+   "titulo": "",
+   "rating": 1871,
+   "variacao": 0,
+   "nasc": "1996",
+   "sexo": "M"
+  },
+  {
+   "id": "14805839",
+   "nome": "Stelio Henriques Uamusse",
+   "titulo": "",
+   "rating": 1861,
+   "variacao": 0,
+   "nasc": "1994",
+   "sexo": "M"
+  },
+  {
+   "id": "14800144",
+   "nome": "Vânia Fausto Da T. Vilhete",
+   "titulo": "WIM",
+   "rating": 1856,
+   "variacao": 0,
+   "nasc": "1985",
+   "sexo": "F"
+  },
+  {
+   "id": "14804174",
+   "nome": "Galilei Carquete",
+   "titulo": "",
+   "rating": 1853,
+   "variacao": 0,
+   "nasc": "2006",
+   "sexo": "M"
+  },
+  {
+   "id": "14801248",
+   "nome": "Marcos Simão Macuacua",
+   "titulo": "",
+   "rating": 1832,
+   "variacao": 4,
+   "nasc": "1998",
+   "sexo": "M"
+  },
+  {
+   "id": "14801639",
+   "nome": "Emanuel de Marques Mondlane Mavale Malua",
+   "titulo": "",
+   "rating": 1826,
+   "variacao": -16,
+   "nasc": "2005",
+   "sexo": "M"
+  },
+  {
+   "id": "14802287",
+   "nome": "Senzo Frederico Magagule",
+   "titulo": "",
+   "rating": 1823,
+   "variacao": 0,
+   "nasc": "2002",
+   "sexo": "M"
+  },
+  {
+   "id": "14802279",
+   "nome": "Bruno Artur Cardoso",
+   "titulo": "",
+   "rating": 1821,
+   "variacao": 0,
+   "nasc": "1999",
+   "sexo": "M"
+  },
+  {
+   "id": "14803151",
+   "nome": "Cerramildo Lussane Tajabo",
+   "titulo": "",
+   "rating": 1814,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "M"
+  },
+  {
+   "id": "14800780",
+   "nome": "Cheila André Sitoe",
+   "titulo": "WCM",
+   "rating": 1808,
+   "variacao": 0,
+   "nasc": "1999",
+   "sexo": "F"
+  },
+  {
+   "id": "14800896",
+   "nome": "Jordao Matavele",
+   "titulo": "",
+   "rating": 1799,
+   "variacao": 0,
+   "nasc": "1987",
+   "sexo": "M"
+  },
+  {
+   "id": "14802384",
+   "nome": "Filipe Benjamim",
+   "titulo": "",
+   "rating": 1794,
+   "variacao": 0,
+   "nasc": "1996",
+   "sexo": "M"
+  },
+  {
+   "id": "14807017",
+   "nome": "Breti Cuembeia",
+   "titulo": "",
+   "rating": 1791,
+   "variacao": 0,
+   "nasc": "1998",
+   "sexo": "M"
+  },
+  {
+   "id": "14800845",
+   "nome": "Emilton Alexandre",
+   "titulo": "",
+   "rating": 1781,
+   "variacao": 0,
+   "nasc": "1997",
+   "sexo": "M"
+  },
+  {
+   "id": "14809516",
+   "nome": "Everton Lazio Agostinho",
+   "titulo": "",
+   "rating": 1776,
+   "variacao": 0,
+   "nasc": "2008",
+   "sexo": "M"
+  },
+  {
+   "id": "14803607",
+   "nome": "Remígio Enoque Cossa",
+   "titulo": "",
+   "rating": 1767,
+   "variacao": 0,
+   "nasc": "2006",
+   "sexo": "M"
+  },
+  {
+   "id": "14800527",
+   "nome": "Mutumane Carlos",
+   "titulo": "",
+   "rating": 1759,
+   "variacao": 0,
+   "nasc": "1997",
+   "sexo": "M"
+  },
+  {
+   "id": "14801167",
+   "nome": "Pedro Alson Bernardo Danca",
+   "titulo": "",
+   "rating": 1746,
+   "variacao": 0,
+   "nasc": "1999",
+   "sexo": "M"
+  },
+  {
+   "id": "14809435",
+   "nome": "Yuran Edgar Alar",
+   "titulo": "",
+   "rating": 1725,
+   "variacao": null,
+   "nasc": "1995",
+   "sexo": "M"
+  },
+  {
+   "id": "14802228",
+   "nome": "Augusto Elídio Cumbane",
+   "titulo": "",
+   "rating": 1719,
+   "variacao": 14,
+   "nasc": "2001",
+   "sexo": "M"
+  },
+  {
+   "id": "14803240",
+   "nome": "Jojo Abdul Sarajabo",
+   "titulo": "",
+   "rating": 1719,
+   "variacao": 0,
+   "nasc": "2003",
+   "sexo": "M"
+  },
+  {
+   "id": "14801523",
+   "nome": "Fernando Zavala",
+   "titulo": "",
+   "rating": 1714,
+   "variacao": 0,
+   "nasc": "1995",
+   "sexo": "M"
+  },
+  {
+   "id": "14809699",
+   "nome": "Samuel José Zerumbair",
+   "titulo": "",
+   "rating": 1711,
+   "variacao": 0,
+   "nasc": "2005",
+   "sexo": "M"
+  },
+  {
+   "id": "14809567",
+   "nome": "Gustavo Gomes Mateus",
+   "titulo": "",
+   "rating": 1708,
+   "variacao": 0,
+   "nasc": "2012",
+   "sexo": "M"
+  },
+  {
+   "id": "14807670",
+   "nome": "Elias Elves Bernardo Cumbe",
+   "titulo": "",
+   "rating": 1706,
+   "variacao": 0,
+   "nasc": "1996",
+   "sexo": "M"
+  },
+  {
+   "id": "14801310",
+   "nome": "Mário Emerson Langa",
+   "titulo": "",
+   "rating": 1706,
+   "variacao": 0,
+   "nasc": "1994",
+   "sexo": "M"
+  },
+  {
+   "id": "14803488",
+   "nome": "Heldo Luis Manhica",
+   "titulo": "",
+   "rating": 1705,
+   "variacao": 0,
+   "nasc": "1993",
+   "sexo": "M"
+  },
+  {
+   "id": "14802848",
+   "nome": "William dos Santos Nombora",
+   "titulo": "",
+   "rating": 1696,
+   "variacao": 0,
+   "nasc": "1993",
+   "sexo": "M"
+  },
+  {
+   "id": "14800250",
+   "nome": "Neusa Aridas De Castro",
+   "titulo": "WCM",
+   "rating": 1694,
+   "variacao": 0,
+   "nasc": "1995",
+   "sexo": "F"
+  },
+  {
+   "id": "14802023",
+   "nome": "Jubilio Alberto Mahassule",
+   "titulo": "",
+   "rating": 1685,
+   "variacao": -12,
+   "nasc": "2000",
+   "sexo": "M"
+  },
+  {
+   "id": "14805316",
+   "nome": "Bruno Eduardo Posso",
+   "titulo": "",
+   "rating": 1685,
+   "variacao": 0,
+   "nasc": "1996",
+   "sexo": "M"
+  },
+  {
+   "id": "14801159",
+   "nome": "Sa Adolfo Mabote",
+   "titulo": "",
+   "rating": 1669,
+   "variacao": -26,
+   "nasc": "1956",
+   "sexo": "M"
+  },
+  {
+   "id": "14800292",
+   "nome": "Nuzela Zacarias Musindo Farnela",
+   "titulo": "WCM",
+   "rating": 1657,
+   "variacao": 0,
+   "nasc": "1998",
+   "sexo": "F"
+  },
+  {
+   "id": "14806436",
+   "nome": "Egas Valdemiro Anselmo",
+   "titulo": "",
+   "rating": 1653,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "M"
+  },
+  {
+   "id": "14806746",
+   "nome": "Miguel Eduardo Taibo Fernandes",
+   "titulo": "",
+   "rating": 1645,
+   "variacao": -5,
+   "nasc": "2010",
+   "sexo": "M"
+  },
+  {
+   "id": "14802171",
+   "nome": "Chineva Rufino Sandramo",
+   "titulo": "WCM",
+   "rating": 1622,
+   "variacao": 0,
+   "nasc": "2007",
+   "sexo": "F"
+  },
+  {
+   "id": "14804310",
+   "nome": "Alberto Lourenço Tembe",
+   "titulo": "",
+   "rating": 1620,
+   "variacao": 0,
+   "nasc": "2002",
+   "sexo": "M"
+  },
+  {
+   "id": "14801906",
+   "nome": "Francisco Matequenha",
+   "titulo": "",
+   "rating": 1616,
+   "variacao": 0,
+   "nasc": "1995",
+   "sexo": "M"
+  },
+  {
+   "id": "14803330",
+   "nome": "Jossiline Estêvão Marqueza",
+   "titulo": "",
+   "rating": 1607,
+   "variacao": 0,
+   "nasc": "2007",
+   "sexo": "F"
+  },
+  {
+   "id": "14800020",
+   "nome": "Gil Filipe Manjate",
+   "titulo": "",
+   "rating": 1600,
+   "variacao": 41,
+   "nasc": "1986",
+   "sexo": "M"
+  },
+  {
+   "id": "14800659",
+   "nome": "Katina Efentakis",
+   "titulo": "",
+   "rating": 1599,
+   "variacao": 0,
+   "nasc": "2002",
+   "sexo": "F"
+  },
+  {
+   "id": "14801027",
+   "nome": "Naira Sinoia",
+   "titulo": "",
+   "rating": 1599,
+   "variacao": 0,
+   "nasc": "2007",
+   "sexo": "F"
+  },
+  {
+   "id": "14807564",
+   "nome": "Lídia José Sozinho",
+   "titulo": "",
+   "rating": 1598,
+   "variacao": 40,
+   "nasc": "2003",
+   "sexo": "F"
+  },
+  {
+   "id": "14804530",
+   "nome": "Adao Francisco Inguane",
+   "titulo": "",
+   "rating": 1593,
+   "variacao": 0,
+   "nasc": "2001",
+   "sexo": "M"
+  },
+  {
+   "id": "14809982",
+   "nome": "Luis Francisco Chauque",
+   "titulo": "",
+   "rating": 1578,
+   "variacao": 0,
+   "nasc": "2009",
+   "sexo": "M"
+  },
+  {
+   "id": "14803259",
+   "nome": "Ester Melina Elias Mapaco",
+   "titulo": "",
+   "rating": 1574,
+   "variacao": 0,
+   "nasc": "2005",
+   "sexo": "F"
+  },
+  {
+   "id": "14801655",
+   "nome": "Bento Bulande",
+   "titulo": "",
+   "rating": 1569,
+   "variacao": 0,
+   "nasc": "1971",
+   "sexo": "M"
+  },
+  {
+   "id": "14802902",
+   "nome": "Domingos Fabiao Zimba",
+   "titulo": "",
+   "rating": 1567,
+   "variacao": 0,
+   "nasc": "1966",
+   "sexo": "M"
+  },
+  {
+   "id": "14801973",
+   "nome": "Dionisio António Mariano",
+   "titulo": "",
+   "rating": 1565,
+   "variacao": 0,
+   "nasc": "1986",
+   "sexo": "M"
+  },
+  {
+   "id": "14807289",
+   "nome": "Millert Verdial Arao Simbinde",
+   "titulo": "",
+   "rating": 1565,
+   "variacao": 0,
+   "nasc": "2008",
+   "sexo": "M"
+  },
+  {
+   "id": "14800683",
+   "nome": "Domingos Langa",
+   "titulo": "",
+   "rating": 1560,
+   "variacao": 0,
+   "nasc": "1958",
+   "sexo": "M"
+  },
+  {
+   "id": "14800373",
+   "nome": "Hayssan Abdul Arnaldo Afu",
+   "titulo": "",
+   "rating": 1545,
+   "variacao": 0,
+   "nasc": "2005",
+   "sexo": "M"
+  },
+  {
+   "id": "14810336",
+   "nome": "Beatriz Ismail Chirombo Cordar",
+   "titulo": "",
+   "rating": 1543,
+   "variacao": 0,
+   "nasc": "2009",
+   "sexo": "F"
+  },
+  {
+   "id": "14800470",
+   "nome": "Sheila Judite Jacinto Sitoe",
+   "titulo": "",
+   "rating": 1543,
+   "variacao": 0,
+   "nasc": "1996",
+   "sexo": "F"
+  },
+  {
+   "id": "14800209",
+   "nome": "Ana Malenda",
+   "titulo": "",
+   "rating": 1538,
+   "variacao": 2,
+   "nasc": "1987",
+   "sexo": "F"
+  },
+  {
+   "id": "14803690",
+   "nome": "Barth Chiloveque",
+   "titulo": "",
+   "rating": 1537,
+   "variacao": 0,
+   "nasc": "1994",
+   "sexo": "M"
+  },
+  {
+   "id": "14808234",
+   "nome": "Aina Shafina Gil Manjate",
+   "titulo": "",
+   "rating": 1534,
+   "variacao": -44,
+   "nasc": "2016",
+   "sexo": "F"
+  },
+  {
+   "id": "14807319",
+   "nome": "Victoria Salvador Mbenzane",
+   "titulo": "",
+   "rating": 1530,
+   "variacao": 0,
+   "nasc": "2008",
+   "sexo": "F"
+  },
+  {
+   "id": "14806118",
+   "nome": "Leonilde Agostinho Macamo",
+   "titulo": "",
+   "rating": 1529,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "F"
+  },
+  {
+   "id": "14802970",
+   "nome": "Carlos Manuel Macucha",
+   "titulo": "",
+   "rating": 1524,
+   "variacao": 0,
+   "nasc": "1965",
+   "sexo": "M"
+  },
+  {
+   "id": "14805936",
+   "nome": "Jermaine Tafar Jazire",
+   "titulo": "",
+   "rating": 1518,
+   "variacao": 0,
+   "nasc": "2014",
+   "sexo": "M"
+  },
+  {
+   "id": "14810158",
+   "nome": "Herminia Esmeraldo Luciano Maliquete",
+   "titulo": "",
+   "rating": 1517,
+   "variacao": 0,
+   "nasc": "2010",
+   "sexo": "F"
+  },
+  {
+   "id": "14809320",
+   "nome": "Samira Momade Jamal",
+   "titulo": "",
+   "rating": 1516,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "F"
+  },
+  {
+   "id": "14801078",
+   "nome": "Efentakis Theodora",
+   "titulo": "",
+   "rating": 1506,
+   "variacao": 0,
+   "nasc": "2003",
+   "sexo": "F"
+  },
+  {
+   "id": "14803704",
+   "nome": "Amelia Carlos Victorino Mafuca",
+   "titulo": "",
+   "rating": 1503,
+   "variacao": 0,
+   "nasc": "2002",
+   "sexo": "F"
+  },
+  {
+   "id": "14801582",
+   "nome": "Madalena Duarte",
+   "titulo": "",
+   "rating": 1501,
+   "variacao": 0,
+   "nasc": "2000",
+   "sexo": "F"
+  },
+  {
+   "id": "14802570",
+   "nome": "Delroy Anesu Jazire",
+   "titulo": "",
+   "rating": 1487,
+   "variacao": 0,
+   "nasc": "2010",
+   "sexo": "M"
+  },
+  {
+   "id": "14807432",
+   "nome": "Giovanna Maline Cassamo",
+   "titulo": "",
+   "rating": 1476,
+   "variacao": 0,
+   "nasc": "2008",
+   "sexo": "F"
+  },
+  {
+   "id": "14805790",
+   "nome": "Tiago Liam Banze Ernesto",
+   "titulo": "",
+   "rating": 1469,
+   "variacao": 0,
+   "nasc": "2015",
+   "sexo": "M"
+  },
+  {
+   "id": "14807742",
+   "nome": "Judêncio Bernardo Machava",
+   "titulo": "",
+   "rating": 1469,
+   "variacao": 0,
+   "nasc": "2008",
+   "sexo": "M"
+  },
+  {
+   "id": "14807491",
+   "nome": "Violet Lebo Tivane",
+   "titulo": "",
+   "rating": 1463,
+   "variacao": 0,
+   "nasc": "2007",
+   "sexo": "F"
+  },
+  {
+   "id": "14803631",
+   "nome": "Esperança Patrício Madzima",
+   "titulo": "",
+   "rating": 1443,
+   "variacao": 0,
+   "nasc": "1999",
+   "sexo": "F"
+  },
+  {
+   "id": "14805570",
+   "nome": "Tonesta Manuel",
+   "titulo": "",
+   "rating": 1409,
+   "variacao": 0,
+   "nasc": "2004",
+   "sexo": "F"
+  },
+  {
+   "id": "14804441",
+   "nome": "Helder Moiseis Mangumo",
+   "titulo": "",
+   "rating": 1405,
+   "variacao": 0,
+   "nasc": "1983",
+   "sexo": "M"
   }
  ],
  "todos": {
