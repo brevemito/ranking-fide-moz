@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ranking FIDE de Moçambique | Brevemito</title>
+<meta name="description" content="Ranking oficial FIDE dos xadrezistas de Moçambique, actualizado automaticamente todos os meses: absoluto, feminino e juniores, com ratings, títulos e variações.">
+<link rel="canonical" href="https://ranking.brevemito.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ranking FIDE de Moçambique">
+<meta property="og:description" content="Quem são os melhores xadrezistas do país? Ranking oficial FIDE, actualizado todos os meses.">
+<meta property="og:url" content="https://ranking.brevemito.com/">
+<meta property="og:image" content="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png">
+<meta name="theme-color" content="#1A1424">
+<link rel="icon" href="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1A1424; --ink2:#241B31; --ink3:#2E2440; --paper:#F6EEDD; --paper2:#EFE4CC;
+    --rust:#E0532A; --marigold:#F4B324; --teal:#0E8A82; --magenta:#D91F63; --linha:#E2D6BC;
+    --txt:#2A2333; --cz:#6B6278;
+  }
+  *{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{ margin:0; background:var(--paper); color:var(--txt); font-family:'Work Sans', Arial, sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  a{ color:inherit; }
+  h1,h2,h3,.serif{ font-family:'Fraunces', Georgia, serif; }
+  .wrap{ max-width:1080px; margin:0 auto; padding:0 clamp(16px,4vw,32px); }
+
+  /* topo */
+  .topo{ background:var(--ink); color:var(--paper); border-bottom:1px solid rgba(246,238,221,.08); }
+  .topo .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:12px; padding-bottom:12px; }
+  .marca{ display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; letter-spacing:.02em; }
+  .marca img{ width:36px; height:36px; border-radius:50%; }
+  .marca small{ display:block; font-weight:500; font-size:12px; color:#B9AFCB; letter-spacing:.04em; }
+  .topo nav{ display:flex; gap:6px; flex-wrap:wrap; }
+  .topo nav a{ text-decoration:none; font-size:14px; font-weight:600; padding:7px 12px; color:#D9CFE8; border:1px solid rgba(246,238,221,.15); }
+  .topo nav a:hover{ color:var(--ink); background:var(--marigold); border-color:var(--marigold); }
+
+  /* apresentação */
+  .hero{ background:var(--ink); color:var(--paper); padding:clamp(40px,7vw,72px) 0 clamp(36px,6vw,56px); position:relative; overflow:hidden; }
+  .hero:before{ content:""; position:absolute; inset:0; opacity:.07; pointer-events:none;
+    background:conic-gradient(#fff 25%,transparent 0 50%,#fff 0 75%,transparent 0) 0 0/64px 64px;
+    -webkit-mask:linear-gradient(100deg,transparent 35%,#000 100%); mask:linear-gradient(100deg,transparent 35%,#000 100%); }
+  .hero .wrap{ position:relative; }
+  .eyebrow{ display:inline-flex; align-items:center; gap:8px; font-size:12.5px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; color:var(--marigold); margin:0 0 14px; }
+  .pulso{ width:9px; height:9px; border-radius:50%; background:#22C07A; box-shadow:0 0 0 0 rgba(34,192,122,.6); animation:pulso 2s infinite; }
+  @keyframes pulso{ 70%{ box-shadow:0 0 0 10px rgba(34,192,122,0); } 100%{ box-shadow:0 0 0 0 rgba(34,192,122,0); } }
+  .hero h1{ font-size:clamp(34px,6vw,58px); line-height:1.05; margin:0 0 14px; letter-spacing:-.01em; }
+  .hero h1 em{ font-style:italic; color:var(--marigold); }
+  .hero p.lead{ max-width:640px; margin:0; font-size:clamp(16px,2vw,18.5px); color:#D9CFE8; }
+  .numeros{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:34px 0 0; padding:0; list-style:none; }
+  .numeros li{ background:rgba(246,238,221,.05); border:1px solid rgba(246,238,221,.1); border-top:3px solid var(--c); padding:16px 16px 14px; }
+  .numeros li:nth-child(1){ --c:var(--marigold); } .numeros li:nth-child(2){ --c:var(--rust); } .numeros li:nth-child(3){ --c:var(--teal); } .numeros li:nth-child(4){ --c:var(--magenta); }
+  .numeros b{ display:block; font-family:'Fraunces', Georgia, serif; font-size:clamp(24px,3.4vw,32px); line-height:1.1; color:#fff; }
+  .numeros span{ font-size:13px; color:#B9AFCB; }
+  .capulana{ height:22px; background:var(--ink); }
+  .capulana svg{ display:block; width:100%; height:100%; }
+
+  /* pódio */
+  .sec{ padding:clamp(44px,6vw,68px) 0 0; }
+  .sec-cab{ display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:10px 24px; margin:0 0 20px; }
+  .sec-cab h2{ font-size:clamp(24px,3.4vw,32px); line-height:1.15; margin:0; color:var(--ink); }
+  .sec-cab p{ margin:4px 0 0; color:var(--cz); font-size:15px; }
+  .podio{ display:grid; grid-template-columns:1fr 1.12fr 1fr; gap:16px; align-items:end; }
+  .lugar{ position:relative; background:#fff; border:1px solid var(--linha); padding:22px 20px 20px; text-align:center; text-decoration:none; transition:transform .2s, box-shadow .2s; }
+  .lugar:hover{ transform:translateY(-4px); box-shadow:0 16px 30px rgba(26,20,36,.1); }
+  .lugar.l1{ background:var(--ink); color:var(--paper); border-color:var(--ink); padding-top:30px; padding-bottom:28px; }
+  .medalha{ width:54px; height:54px; margin:0 auto 12px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:24px; color:#fff; box-shadow:inset 0 -4px 0 rgba(0,0,0,.18); }
+  .l1 .medalha{ background:#C9A227; width:64px; height:64px; font-size:28px; }
+  .l2 .medalha{ background:#9AA3AB; } .l3 .medalha{ background:#B4713F; }
+  .lugar h3{ font-size:clamp(18px,2.2vw,21px); line-height:1.2; margin:0 0 6px; }
+  .lugar .tt{ display:inline-block; font-size:11.5px; font-weight:700; padding:2px 8px; background:var(--marigold); color:var(--ink); margin-bottom:10px; }
+  .lugar .rt{ display:block; font-family:'Fraunces', Georgia, serif; font-size:clamp(30px,4vw,40px); line-height:1; color:var(--ink); }
+  .l1 .rt{ color:var(--marigold); }
+  .lugar .vr{ display:block; margin-top:6px; font-size:13.5px; }
+  .l1 h3{ color:#fff; }
+
+  /* tabela */
+  .painel{ background:#fff; border:1px solid var(--linha); }
+  .ferramentas{ display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; padding:14px; border-bottom:1px solid var(--linha); background:var(--paper2); }
+  .separadores{ display:flex; flex-wrap:wrap; gap:6px; }
+  .separadores button{ font:inherit; font-size:14px; font-weight:600; padding:9px 14px; background:#fff; color:var(--ink); border:1.5px solid var(--linha); cursor:pointer; }
+  .separadores button small{ margin-left:6px; font-size:12px; color:var(--cz); font-weight:700; }
+  .separadores button[aria-selected="true"]{ background:var(--ink); color:#fff; border-color:var(--ink); }
+  .separadores button[aria-selected="true"] small{ color:var(--marigold); }
+  .busca{ display:flex; align-items:center; gap:8px; background:#fff; border:1.5px solid var(--linha); padding:0 12px; min-width:240px; flex:0 1 320px; }
+  .busca svg{ width:18px; height:18px; stroke:#8A8197; fill:none; stroke-width:2; stroke-linecap:round; }
+  .busca input{ flex:1; border:0; outline:none; font:inherit; font-size:15px; padding:9px 0; background:transparent; color:var(--txt); min-width:0; }
+  .tab-rolo{ overflow-x:auto; }
+  table{ width:100%; border-collapse:collapse; font-size:15px; }
+  th{ text-align:left; font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--cz); font-weight:700; padding:10px 14px; border-bottom:1px solid var(--linha); white-space:nowrap; }
+  th.num, td.num{ text-align:right; }
+  td{ padding:11px 14px; border-bottom:1px solid #F1EADB; vertical-align:middle; }
+  tbody tr:hover{ background:#FBF7EE; }
+  td.pos{ width:56px; font-weight:700; color:var(--cz); font-variant-numeric:tabular-nums; }
+  .bola{ display:inline-flex; width:28px; height:28px; border-radius:50%; align-items:center; justify-content:center; color:#fff; font-size:13px; }
+  .p1 .bola{ background:#C9A227; } .p2 .bola{ background:#9AA3AB; } .p3 .bola{ background:#B4713F; }
+  td.nome a{ font-weight:600; color:var(--ink); text-decoration:none; }
+  td.nome a:hover{ color:var(--rust); text-decoration:underline; }
+  .tt-s{ display:inline-block; margin-left:8px; font-size:11px; font-weight:700; padding:1px 6px; background:var(--marigold); color:var(--ink); vertical-align:1px; }
+  td.rating{ font-weight:700; color:var(--ink); font-variant-numeric:tabular-nums; }
+  td.ano{ color:var(--cz); font-variant-numeric:tabular-nums; }
+  .v{ font-size:13px; font-weight:700; font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .v.up{ color:#15803D; } .v.dn{ color:#C2410C; } .v.eq{ color:#A39CB0; } .v.nv{ color:var(--teal); }
+  .mais{ display:block; width:100%; padding:14px; border:0; border-top:1px solid var(--linha); background:#fff; font:inherit; font-weight:700; color:var(--rust); cursor:pointer; }
+  .mais:hover{ background:#FBF7EE; }
+  .mais[hidden]{ display:none; }
+  .vazio{ padding:28px; text-align:center; color:var(--cz); }
+  .rodape-tab{ display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; padding:12px 14px; font-size:13.5px; color:var(--cz); border-top:1px solid var(--linha); background:var(--paper2); }
+
+  /* subidas + informação */
+  .duas{ display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .caixa{ background:#fff; border:1px solid var(--linha); padding:22px; }
+  .caixa h3{ margin:0 0 14px; font-size:20px; color:var(--ink); }
+  .subidas{ list-style:none; margin:0; padding:0; }
+  .subidas li{ display:flex; align-items:center; gap:12px; padding:10px 0; border-top:1px dashed var(--linha); }
+  .subidas li:first-child{ border-top:0; }
+  .subidas b{ flex:1; font-weight:600; color:var(--ink); }
+  .subidas b small{ display:block; font-weight:500; color:var(--cz); font-size:13px; }
+  .subidas .ganho{ font-family:'Fraunces', Georgia, serif; font-weight:700; font-size:20px; color:#15803D; }
+  .glos{ list-style:none; margin:0 0 14px; padding:0; display:grid; gap:8px; }
+  .glos li{ font-size:15px; }
+  .glos b{ display:inline-block; min-width:46px; text-align:center; margin-right:8px; padding:1px 6px; font-size:12px; background:var(--marigold); color:var(--ink); }
+  .caixa p{ margin:0 0 10px; font-size:15px; }
+
+  /* chamada */
+  .chamada{ margin:clamp(44px,6vw,68px) 0 0; background:var(--ink); color:var(--paper); padding:clamp(24px,4vw,36px); display:grid; grid-template-columns:1fr auto; gap:20px; align-items:center; position:relative; overflow:hidden; }
+  .chamada:before{ content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,var(--rust),var(--marigold),var(--teal),var(--magenta)); }
+  .chamada h3{ margin:0 0 6px; font-size:clamp(20px,2.6vw,26px); color:#fff; }
+  .chamada p{ margin:0; color:#D9CFE8; }
+  .btn{ display:inline-flex; align-items:center; gap:8px; padding:12px 18px; font-weight:700; text-decoration:none; background:var(--marigold); color:var(--ink); border:2px solid var(--marigold); white-space:nowrap; }
+  .btn:hover{ background:transparent; color:var(--marigold); }
+  .btn svg{ width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2.4; stroke-linecap:round; stroke-linejoin:round; }
+
+  /* rodapé */
+  .chapa{ height:30px; margin-top:clamp(44px,6vw,68px); background-image:repeating-linear-gradient(100deg,var(--ink) 0 14px,var(--ink2) 14px 28px); }
+  footer{ background:var(--ink); color:#B9AFCB; padding:28px 0 34px; font-size:14px; }
+  footer .wrap{ display:flex; flex-wrap:wrap; gap:14px 28px; justify-content:space-between; align-items:center; }
+  footer a{ color:#F6EEDD; text-decoration:none; border-bottom:1px solid rgba(246,238,221,.3); }
+  footer a:hover{ border-color:#F6EEDD; }
+  footer nav{ display:flex; flex-wrap:wrap; gap:16px; }
+
+  .carregando .esq{ background:linear-gradient(90deg,#EFE6D2,#F8F2E4,#EFE6D2); background-size:200% 100%; animation:brilho 1.2s infinite; color:transparent !important; }
+  @keyframes brilho{ to{ background-position:-200% 0; } }
+
+  @media (max-width:820px){
+    .numeros{ grid-template-columns:repeat(2,1fr); }
+    .podio{ grid-template-columns:1fr; }
+    .lugar.l1{ order:-1; }
+    .duas{ grid-template-columns:1fr; }
+    .chamada{ grid-template-columns:1fr; }
+    .topo nav a.opc{ display:none; }
+    .lugar, .lugar.l1{ display:grid; grid-template-columns:auto 1fr auto; grid-template-rows:auto auto; column-gap:14px; text-align:left; padding:16px 18px; align-items:center; }
+    .lugar .medalha, .l1 .medalha{ grid-row:1 / 3; margin:0; width:46px; height:46px; font-size:20px; }
+    .lugar h3{ margin:0; }
+    .lugar .tt{ grid-column:2; grid-row:2; justify-self:start; margin:4px 0 0; }
+    .lugar .rt{ grid-column:3; grid-row:1; font-size:28px; text-align:right; }
+    .lugar .vr{ grid-column:3; grid-row:2; margin:4px 0 0; text-align:right; font-size:12.5px; }
+  }
+  @media (max-width:560px){
+    th.ano, td.ano{ display:none; }
+    td, th{ padding:10px 9px; }
+    .busca{ min-width:0; flex:1 1 100%; }
+  }
+  @media (prefers-reduced-motion:reduce){ *{ animation:none !important; transition:none !important; } }
+</style>
+</head>
+<body class="carregando">
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="https://brevemito.com/">
+      <img src="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png" alt="Brevemito" width="36" height="36">
+      <span>Brevemito<small>Ranking de xadrez</small></span>
+    </a>
+    <nav aria-label="Ligações">
+      <a class="opc" href="#tabela">Ranking</a>
+      <a class="opc" href="#info">Como funciona</a>
+      <a href="https://brevemito.com/xadrez/">Xadrez no Brevemito</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow"><span class="pulso" aria-hidden="true"></span>Lista oficial FIDE de <span class="esq" data-c="lista_nome">Dezembro de 2026</span></p>
+    <h1>Ranking FIDE de <em>Moçambique</em></h1>
+    <p class="lead">Os melhores xadrezistas do país no ritmo clássico, segundo a lista oficial da Federação Internacional de Xadrez. Actualizado automaticamente sempre que a FIDE publica uma lista nova.</p>
+    <ul class="numeros">
+      <li><b class="esq" data-c="total_activos">93</b><span>jogadores activos</span></li>
+      <li><b class="esq" data-c="topo">2235</b><span>rating do n.º 1</span></li>
+      <li><b class="esq" data-c="media_top10">2028</b><span>média do top 10</span></li>
+      <li><b class="esq" data-c="total_titulados">14</b><span>jogadores com título FIDE</span></li>
+    </ul>
+  </div>
+</section>
+<div class="capulana" aria-hidden="true">
+  <svg viewBox="0 0 120 10" preserveAspectRatio="none"><polygon points="0,10 10,0 20,10" fill="#E0532A"/><polygon points="20,10 30,0 40,10" fill="#F4B324"/><polygon points="40,10 50,0 60,10" fill="#0E8A82"/><polygon points="60,10 70,0 80,10" fill="#D91F63"/><polygon points="80,10 90,0 100,10" fill="#E0532A"/><polygon points="100,10 110,0 120,10" fill="#F4B324"/></svg>
+</div>
+
+<main class="wrap">
+
+  <section class="sec" aria-labelledby="t-podio">
+    <div class="sec-cab">
+      <div>
+        <h2 id="t-podio">O pódio nacional</h2>
+        <p>Os três jogadores activos com o rating mais alto do país.</p>
+      </div>
+    </div>
+    <div class="podio" id="podio"></div>
+  </section>
+
+  <section class="sec" id="tabela" aria-labelledby="t-tabela">
+    <div class="sec-cab">
+      <div>
+        <h2 id="t-tabela">Ranking completo</h2>
+        <p>Todos os jogadores activos de Moçambique na lista FIDE. Toque num nome para ver o perfil oficial.</p>
+      </div>
+    </div>
+    <div class="painel">
+      <div class="ferramentas">
+        <div class="separadores" role="tablist" aria-label="Categoria">
+          <button role="tab" aria-selected="true" data-cat="todos">Absoluto <small id="n-todos"></small></button>
+          <button role="tab" aria-selected="false" data-cat="fem">Feminino <small id="n-fem"></small></button>
+          <button role="tab" aria-selected="false" data-cat="jun">Juniores Sub-20 <small id="n-jun"></small></button>
+        </div>
+        <label class="busca">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input type="search" id="busca" placeholder="Procurar jogador…" aria-label="Procurar jogador" autocomplete="off">
+        </label>
+      </div>
+      <div class="tab-rolo">
+        <table>
+          <thead><tr><th>#</th><th>Jogador</th><th class="num">Rating</th><th class="num">Mês</th><th class="num ano">Nasc.</th></tr></thead>
+          <tbody id="corpo"><tr><td colspan="5" class="vazio">A carregar o ranking…</td></tr></tbody>
+        </table>
+      </div>
+      <button type="button" class="mais" id="mais" hidden>Ver mais jogadores</button>
+      <div class="rodape-tab"><span id="contagem"></span><span>Mês: pontos ganhos ou perdidos desde a lista anterior</span></div>
+    </div>
+  </section>
+
+  <section class="sec" id="info">
+    <div class="duas">
+      <div class="caixa">
+        <h3>Maiores subidas do mês</h3>
+        <ul class="subidas" id="subidas"><li><b>A carregar…</b></li></ul>
+      </div>
+      <div class="caixa">
+        <h3>Como funciona</h3>
+        <p>Só entram jogadores <strong>activos</strong>: a FIDE marca como inactivo quem não joga partidas avaliadas há mais de um ano. A categoria juniores inclui quem nasceu em <span data-c="juniores_desde">2006</span> ou depois.</p>
+        <ul class="glos">
+          <li><b>FM</b>Mestre FIDE</li>
+          <li><b>CM</b>Candidato a Mestre</li>
+          <li><b>WIM</b>Mestre Internacional Feminina</li>
+          <li><b>WCM</b>Candidata a Mestre Feminina</li>
+        </ul>
+        <p style="color:var(--cz);font-size:14px;margin:0">Fonte: <a href="https://ratings.fide.com/rankings.phtml?country=MOZ" target="_blank" rel="noopener">FIDE</a>, lista de ratings de xadrez clássico. Dados actualizados em <span data-c="gerado">12/12/2026</span>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="chamada">
+    <div>
+      <h3>Treine para subir no ranking</h3>
+      <p>Um desafio de xadrez novo todos os dias, tirado das partidas de Capablanca.</p>
+    </div>
+    <a class="btn" href="https://leitura.brevemito.com/#desafio">Resolver o desafio de hoje <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+  </section>
+
+</main>
+
+<div class="chapa" aria-hidden="true"></div>
+<footer>
+  <div class="wrap">
+    <span>© Brevemito · Dados oficiais da FIDE, apresentados pelo Brevemito</span>
+    <nav aria-label="Rodapé">
+      <a href="https://brevemito.com/">brevemito.com</a>
+      <a href="https://brevemito.com/xadrez/">Xadrez</a>
+      <a href="https://leitura.brevemito.com/">Leitura Paulatina</a>
+      <a href="https://brevemito.com/contacto/">Contacto</a>
+    </nav>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var dados = null, cat = "todos", termo = "", limite = 20;
+  var TIT = {FM:"Mestre FIDE",CM:"Candidato a Mestre",IM:"Mestre Internacional",GM:"Grande Mestre",WIM:"Mestre Internacional Feminina",WFM:"Mestre FIDE Feminina",WCM:"Candidata a Mestre Feminina",WGM:"Grande Mestre Feminina"};
+  function $(id) { return document.getElementById(id); }
+  function esc(t) { return String(t == null ? "" : t).replace(/[&<>"]/g, function (c) { return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]; }); }
+  function norm(t) { return String(t || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, ""); }
+  function vari(v) {
+    if (v === null || v === undefined) return '<span class="v nv">novo</span>';
+    if (v > 0) return '<span class="v up">+' + v + '</span>';
+    if (v < 0) return '<span class="v dn">' + v + '</span>';
+    return '<span class="v eq">=</span>';
+  }
+  function perfil(j) { return "https://ratings.fide.com/profile/" + encodeURIComponent(j.id); }
+  function titulo(j, cls) { return j.titulo ? '<span class="' + cls + '" title="' + (TIT[j.titulo] || "") + '">' + esc(j.titulo) + '</span>' : ""; }
+
+  function lista() {
+    var L = dados.completo || [];
+    if (cat === "fem") L = L.filter(function (j) { return j.sexo === "F"; });
+    if (cat === "jun") L = L.filter(function (j) { return +j.nasc >= dados.juniores_desde; });
+    return L;
+  }
+
+  function podio() {
+    var t = (dados.completo || []).slice(0, 3), ordem = [1, 0, 2];
+    $("podio").innerHTML = ordem.filter(function (i) { return t[i]; }).map(function (i) {
+      var j = t[i];
+      return '<a class="lugar l' + (i + 1) + '" href="' + perfil(j) + '" target="_blank" rel="noopener">' +
+        '<div class="medalha">' + (i + 1) + '</div><h3>' + esc(j.nome) + '</h3>' + titulo(j, "tt") +
+        '<span class="rt">' + j.rating + '</span><span class="vr">' + vari(j.variacao) + ' este mês</span></a>';
+    }).join("");
+  }
+
+  function tabela() {
+    var L = lista(), q = norm(termo), linhas = [], total = 0;
+    L.forEach(function (j, i) {
+      if (q && norm(j.nome).indexOf(q) < 0) return;
+      total++;
+      if (!q && linhas.length >= limite) return;
+      var p = i + 1, cls = p <= 3 ? ' class="p' + p + '"' : "";
+      linhas.push('<tr' + cls + '><td class="pos">' + (p <= 3 ? '<span class="bola">' + p + '</span>' : p) + '</td>' +
+        '<td class="nome"><a href="' + perfil(j) + '" target="_blank" rel="noopener">' + esc(j.nome) + '</a>' + titulo(j, "tt-s") + '</td>' +
+        '<td class="num rating">' + j.rating + '</td><td class="num">' + vari(j.variacao) + '</td><td class="num ano">' + esc(j.nasc) + '</td></tr>');
+    });
+    $("corpo").innerHTML = linhas.length ? linhas.join("") : '<tr><td colspan="5" class="vazio">Nenhum jogador encontrado com esse nome.</td></tr>';
+    $("contagem").textContent = (q ? total + (total === 1 ? " jogador encontrado" : " jogadores encontrados") : "A mostrar " + linhas.length + " de " + total + " jogadores");
+    var resto = total - linhas.length;
+    $("mais").hidden = q || resto <= 0;
+    $("mais").textContent = "Ver mais " + Math.min(20, resto) + " jogadores";
+  }
+
+  function subidas() {
+    var L = dados.subidas || [];
+    $("subidas").innerHTML = L.length ? L.map(function (j) {
+      return '<li><b>' + esc(j.nome) + '<small>' + j.rating + ' pontos' + (j.titulo ? " · " + esc(j.titulo) : "") + '</small></b><span class="ganho">+' + j.variacao + '</span></li>';
+    }).join("") : '<li><b>Sem subidas registadas nesta lista.</b></li>';
+  }
+
+  function preencherTextos() {
+    var g = (dados.gerado || "").split("-");
+    var valores = {
+      lista_nome: dados.lista_nome, total_activos: dados.total_activos,
+      topo: dados.completo && dados.completo[0] ? dados.completo[0].rating : "",
+      media_top10: dados.media_top10, total_titulados: dados.total_titulados,
+      juniores_desde: dados.juniores_desde, gerado: g.length === 3 ? g[2] + "/" + g[1] + "/" + g[0] : dados.gerado
+    };
+    [].forEach.call(document.querySelectorAll("[data-c]"), function (e) {
+      var v = valores[e.getAttribute("data-c")];
+      if (v !== undefined && v !== "") e.textContent = v;
+    });
+    var c = dados.completo || [];
+    $("n-todos").textContent = c.length;
+    $("n-fem").textContent = c.filter(function (j) { return j.sexo === "F"; }).length;
+    $("n-jun").textContent = c.filter(function (j) { return +j.nasc >= dados.juniores_desde; }).length;
+    document.title = "Ranking FIDE de Moçambique, " + dados.lista_nome + " | Brevemito";
+  }
+
+  [].forEach.call(document.querySelectorAll(".separadores button"), function (b) {
+    b.addEventListener("click", function () {
+      cat = b.getAttribute("data-cat"); limite = 20;
+      [].forEach.call(document.querySelectorAll(".separadores button"), function (x) { x.setAttribute("aria-selected", x === b ? "true" : "false"); });
+      tabela();
+    });
+  });
+  $("mais").addEventListener("click", function () { limite += 20; tabela(); });
+  $("busca").addEventListener("input", function () { termo = this.value.trim(); tabela(); });
+
+  fetch("ranking.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (d) {
+      dados = d;
+      document.body.classList.remove("carregando");
+      preencherTextos(); podio(); tabela(); subidas();
+    })
+    .catch(function () {
+      document.body.classList.remove("carregando");
+      $("corpo").innerHTML = '<tr><td colspan="5" class="vazio">Não foi possível carregar o ranking. Tente novamente dentro de alguns minutos.</td></tr>';
+    });
+})();
+</script>
+</body>
+</html>
