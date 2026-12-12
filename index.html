@@ -13,6 +13,7 @@
 <meta property="og:image" content="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png">
 <meta name="theme-color" content="#1A1424">
 <link rel="icon" href="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2025180156238150" crossorigin="anonymous"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -29,15 +30,76 @@
   h1,h2,h3,.serif{ font-family:'Fraunces', Georgia, serif; }
   .wrap{ max-width:1080px; margin:0 auto; padding:0 clamp(16px,4vw,32px); }
 
-  /* topo */
-  .topo{ background:var(--ink); color:var(--paper); border-bottom:1px solid rgba(246,238,221,.08); }
-  .topo .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding-top:12px; padding-bottom:12px; }
-  .marca{ display:flex; align-items:center; gap:10px; text-decoration:none; font-weight:700; letter-spacing:.02em; }
-  .marca img{ width:36px; height:36px; border-radius:50%; }
-  .marca small{ display:block; font-weight:500; font-size:12px; color:#B9AFCB; letter-spacing:.04em; }
-  .topo nav{ display:flex; gap:6px; flex-wrap:wrap; }
-  .topo nav a{ text-decoration:none; font-size:14px; font-weight:600; padding:7px 12px; color:#D9CFE8; border:1px solid rgba(246,238,221,.15); }
-  .topo nav a:hover{ color:var(--ink); background:var(--marigold); border-color:var(--marigold); }
+  /* cabeçalho igual ao brevemito.com */
+  .cab{ position:sticky; top:0; z-index:50; background:#fff; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif; }
+  .cab:after{ content:""; display:block; height:10px; background:repeating-linear-gradient(90deg,#7C838A 0 3px,#9AA1A8 3px 14px); }
+  .cab-in{ max-width:1290px; margin:0 auto; padding:0 24px; display:flex; align-items:center; justify-content:center; min-height:85px; }
+  .cab-marca{ display:none; align-items:center; gap:14px; text-decoration:none; color:#1A202C; font-size:26px; font-weight:600; }
+  .cab-marca img{ width:56px; height:56px; border-radius:50%; }
+  .cab-nav ul{ list-style:none; margin:0; padding:0; }
+  .cab-nav > ul{ display:flex; flex-wrap:wrap; justify-content:center; }
+  .cab-nav > ul > li{ position:relative; }
+  .cab-nav > ul > li > a{ display:flex; align-items:center; gap:4px; padding:12px 10px; font-size:17px; color:#52606D; text-decoration:none; line-height:1.2; }
+  .cab-nav > ul > li > a:hover, .cab-nav > ul > li:hover > a, .cab-nav a.actual{ color:#1A202C; }
+  .sv{ width:14px; height:14px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; }
+  .cab-nav .sub{ display:none; position:absolute; top:100%; left:0; min-width:220px; background:#1F2933; padding:6px 0; box-shadow:0 10px 24px rgba(0,0,0,.18); z-index:60; }
+  .cab-nav > ul > li:nth-last-child(-n+4) > .sub{ left:auto; right:0; }
+  .cab-nav li:hover > .sub, .cab-nav li:focus-within > .sub{ display:block; }
+  .cab-nav .sub a{ display:block; padding:10px 18px; font-size:13px; color:#F9F9FB; text-decoration:none; border-bottom:1px solid rgba(255,255,255,.08); white-space:nowrap; }
+  .cab-nav .sub li:last-child a{ border-bottom:0; }
+  .cab-nav .sub a:hover, .cab-nav .sub a[aria-current]{ background:rgba(255,255,255,.08); color:#F4B324; }
+  .cab-burger{ display:none; margin-left:auto; background:none; border:0; padding:8px; cursor:pointer; color:#52606D; }
+  .cab-burger svg{ width:26px; height:26px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; }
+  .gaveta-fundo{ position:fixed; inset:0; background:rgba(0,0,0,.55); z-index:90; }
+  .gaveta{ position:fixed; top:0; right:0; bottom:0; width:min(86vw,360px); background:#1F2933; color:#F9F9FB; z-index:100; overflow-y:auto; padding:58px 0 24px; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; box-shadow:-10px 0 30px rgba(0,0,0,.3); }
+  .gaveta[hidden], .gaveta-fundo[hidden]{ display:none; }
+  .gaveta-fechar{ position:absolute; top:10px; right:10px; background:none; border:0; color:#F9F9FB; padding:8px; cursor:pointer; }
+  .gaveta-fechar svg{ width:24px; height:24px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; }
+  .gaveta ul{ list-style:none; margin:0; padding:0; }
+  .gaveta .lin{ display:flex; align-items:stretch; border-bottom:1px solid rgba(255,255,255,.1); }
+  .gaveta .lin a{ flex:1; padding:14px 22px; color:#F9F9FB; text-decoration:none; font-size:16px; }
+  .gaveta .abre{ background:none; border:0; border-left:1px solid rgba(255,255,255,.1); color:#F9F9FB; width:54px; cursor:pointer; }
+  .gaveta .abre .sv{ width:18px; height:18px; transition:transform .2s; }
+  .gaveta .abre[aria-expanded="true"] .sv{ transform:rotate(180deg); }
+  .gaveta .sub{ display:none; background:rgba(0,0,0,.18); }
+  .gaveta .sub.aberto{ display:block; }
+  .gaveta .sub a{ display:block; padding:12px 22px 12px 36px; color:#D9DEE3; text-decoration:none; font-size:15px; border-bottom:1px solid rgba(255,255,255,.06); }
+  .gaveta a:hover{ color:#F4B324; }
+  @media (max-width:1024px){
+    .cab-nav{ display:none; }
+    .cab-marca{ display:flex; }
+    .cab-burger{ display:block; }
+    .cab-in{ justify-content:flex-start; min-height:80px; }
+  }
+  @media (max-width:480px){
+    .cab-marca{ font-size:22px; } .cab-marca img{ width:48px; height:48px; }
+  }
+
+  /* espaços publicitários */
+  .pub{ margin:clamp(36px,5vw,52px) 0 0; }
+  .pub-rotulo{ display:block; text-align:center; font-size:10.5px; letter-spacing:.12em; text-transform:uppercase; color:#9A93A6; margin:0 0 6px; }
+  .pub-banner{ display:block; border-radius:6px; overflow:hidden; box-shadow:0 12px 28px rgba(26,20,36,.12); transition:transform .25s; }
+  .pub-banner:hover{ transform:translateY(-3px); }
+  .pub-banner picture{ display:block; }
+  .pub-banner img{ display:block; width:100%; height:auto; border:0; }
+  .pub-banner[hidden]{ display:none; }
+  .chessad{ position:relative; display:grid; grid-template-columns:auto 1fr auto; gap:22px; align-items:center; padding:22px 26px; background:#1E1E1E; color:#fff; border-radius:12px; overflow:hidden; text-decoration:none; box-shadow:0 10px 24px rgba(0,0,0,.2); }
+  .chessad:before{ content:""; position:absolute; left:0; right:0; top:0; height:4px; background:linear-gradient(90deg,#C8000A,#C8892B 33%,#B4552F 66%,#2F7D6E); }
+  .chessad:after{ content:""; position:absolute; inset:0; pointer-events:none; background-image:linear-gradient(45deg,rgba(129,182,76,.06) 25%,transparent 25%),linear-gradient(-45deg,rgba(129,182,76,.06) 25%,transparent 25%); background-size:44px 44px; }
+  .chessad > *{ position:relative; z-index:1; }
+  .chessad-logo{ width:56px; height:56px; border-radius:12px; background:#81B64C; display:flex; align-items:center; justify-content:center; }
+  .chessad-logo svg{ width:32px; height:32px; }
+  .chessad b{ display:block; font-family:Georgia, serif; font-size:clamp(18px,2.2vw,22px); line-height:1.25; }
+  .chessad b span{ color:#A3D160; }
+  .chessad small{ display:block; margin-top:4px; font-size:14px; color:rgba(255,255,255,.72); }
+  .chessad-btn{ display:inline-flex; align-items:center; gap:8px; padding:12px 18px; background:#81B64C; color:#1E1E1E; font-weight:800; border-radius:8px; box-shadow:0 4px 0 #5D8A34; white-space:nowrap; }
+  .chessad:hover .chessad-btn{ background:#A3D160; }
+  .chessad-btn svg{ width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2.5; stroke-linecap:round; stroke-linejoin:round; }
+  .chessad-tag{ position:absolute; top:10px; right:14px; font-size:10px; letter-spacing:.08em; text-transform:uppercase; color:rgba(255,255,255,.45); }
+  @media (max-width:700px){
+    .chessad{ grid-template-columns:auto 1fr; padding:22px 18px 18px; }
+    .chessad-btn{ grid-column:1 / -1; justify-content:center; }
+  }
 
   /* apresentação */
   .hero{ background:var(--ink); color:var(--paper); padding:clamp(40px,7vw,72px) 0 clamp(36px,6vw,56px); position:relative; overflow:hidden; }
@@ -152,7 +214,6 @@
     .lugar.l1{ order:-1; }
     .duas{ grid-template-columns:1fr; }
     .chamada{ grid-template-columns:1fr; }
-    .topo nav a.opc{ display:none; }
     .lugar, .lugar.l1{ display:grid; grid-template-columns:auto 1fr auto; grid-template-rows:auto auto; column-gap:14px; text-align:left; padding:16px 18px; align-items:center; }
     .lugar .medalha, .l1 .medalha{ grid-row:1 / 3; margin:0; width:46px; height:46px; font-size:20px; }
     .lugar h3{ margin:0; }
@@ -170,19 +231,46 @@
 </head>
 <body class="carregando">
 
-<header class="topo">
-  <div class="wrap">
-    <a class="marca" href="https://brevemito.com/">
-      <img src="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png" alt="Brevemito" width="36" height="36">
-      <span>Brevemito<small>Ranking de xadrez</small></span>
-    </a>
-    <nav aria-label="Ligações">
-      <a class="opc" href="#tabela">Ranking</a>
-      <a class="opc" href="#info">Como funciona</a>
-      <a href="https://brevemito.com/xadrez/">Xadrez no Brevemito</a>
+<header class="cab">
+  <div class="cab-in">
+    <a class="cab-marca" href="https://brevemito.com/"><img src="https://brevemito.com/wp-content/uploads/2026/06/cropped-cropped-brevemito-logo.png" alt="" width="56" height="56"><span>Brevemito</span></a>
+    <nav class="cab-nav" aria-label="Menu principal">
+    <ul>
+      <li><a href="https://brevemito.com/">INICIO</a></li>
+      <li><a href="https://brevemito.com/quizzes/">Quizzes</a></li>
+      <li class="tem-sub"><a href="https://vagas.brevemito.com">Emprego<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://brevemito.com/anunciar-vaga/">Anunciar Vaga</a></li></ul></li>
+      <li class="tem-sub"><a href="https://brevemito.com/capitais-do-mundo-jogo-educativo-multiplayer/">JOGOS<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://brevemito.com/mozquiz-arena/">MozQuiz Arena</a></li><li><a href="https://brevemito.com/brevemito-atlas/">Brevemito Atlas</a></li><li><a href="https://brevemito.com/brevemito-python/">Brevemito Python</a></li><li><a href="https://brevemito.com/%e2%9a%a1-jamal-powerlab/">Jamal PowerLab</a></li></ul></li>
+      <li><a href="https://brevemito.com/contacto/">Contacto</a></li>
+      <li class="tem-sub"><a href="https://brevemito.com/formacao-profissional/">Formação Profissional<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://circuitos.brevemito.com">Circuitos Eléctricos</a></li><li><a href="https://brevemito.com/842-2/">Exame de Física</a></li><li><a href="https://brevemito.com/definir-as-grandezas-eletricas/">Definir as Grandezas Elétricas</a></li><li><a href="https://brevemito.com/actividades-medicoes-eletricas/">Actividades – Medições Elétricas</a></li><li><a href="https://leitura.brevemito.com">Leitura Paulatina</a></li></ul></li>
+      <li class="tem-sub"><a href="https://brevemito.com/xadrez/" class="actual">Xadrez<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://ranking.brevemito.com/" aria-current="page">Ranking FIDE de Moçambique</a></li><li><a href="https://leitura.brevemito.com/#desafio">Desafio de xadrez do dia</a></li></ul></li>
+      <li class="tem-sub"><a href="https://brevemito.com/loja/">Loja<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://brevemito.com/minha-conta/">Minha conta</a></li><li><a href="https://brevemito.com/carrinho/">Carrinho</a></li><li><a href="https://brevemito.com/finalizar-compra/">Finalização de compra</a></li><li><a href="https://brevemito.com/minha-conta/downloads/">Downloads</a></li></ul></li>
+      <li class="tem-sub"><a href="https://brevemito.com/sobre/">Sobre<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://brevemito.com/politica-de-cookies/">Política de Cookies</a></li></ul></li>
+      <li class="tem-sub"><a href="https://brevemito.com/eventos/">Torneios de Xadrez<svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></a><ul class="sub"><li><a href="https://brevemito.com/olimpiada-de-xadrez-2026/">Moçambique na Olimpíada de Xadrez 2026</a></li><li><a href="https://brevemito.com/publicar-um-evento/">Publicar um evento</a></li></ul></li>
+      <li><a href="https://brevemito.com/brevemito-magazine/">BREVEMITO Magazine</a></li>
+    </ul>
     </nav>
+    <button type="button" class="cab-burger" id="abrir-menu" aria-label="Abrir menu" aria-controls="gaveta" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
+<div class="gaveta-fundo" id="gaveta-fundo" hidden></div>
+<aside class="gaveta" id="gaveta" aria-label="Menu" hidden>
+  <button type="button" class="gaveta-fechar" id="fechar-menu" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+  <nav aria-label="Menu principal (telemóvel)">
+    <ul>
+      <li><div class="lin"><a href="https://brevemito.com/">INICIO</a></div></li>
+      <li><div class="lin"><a href="https://brevemito.com/quizzes/">Quizzes</a></div></li>
+      <li><div class="lin"><a href="https://vagas.brevemito.com">Emprego</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Emprego"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://brevemito.com/anunciar-vaga/">Anunciar Vaga</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/capitais-do-mundo-jogo-educativo-multiplayer/">JOGOS</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de JOGOS"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://brevemito.com/mozquiz-arena/">MozQuiz Arena</a></li><li><a href="https://brevemito.com/brevemito-atlas/">Brevemito Atlas</a></li><li><a href="https://brevemito.com/brevemito-python/">Brevemito Python</a></li><li><a href="https://brevemito.com/%e2%9a%a1-jamal-powerlab/">Jamal PowerLab</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/contacto/">Contacto</a></div></li>
+      <li><div class="lin"><a href="https://brevemito.com/formacao-profissional/">Formação Profissional</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Formação Profissional"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://circuitos.brevemito.com">Circuitos Eléctricos</a></li><li><a href="https://brevemito.com/842-2/">Exame de Física</a></li><li><a href="https://brevemito.com/definir-as-grandezas-eletricas/">Definir as Grandezas Elétricas</a></li><li><a href="https://brevemito.com/actividades-medicoes-eletricas/">Actividades – Medições Elétricas</a></li><li><a href="https://leitura.brevemito.com">Leitura Paulatina</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/xadrez/">Xadrez</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Xadrez"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://ranking.brevemito.com/">Ranking FIDE de Moçambique</a></li><li><a href="https://leitura.brevemito.com/#desafio">Desafio de xadrez do dia</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/loja/">Loja</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Loja"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://brevemito.com/minha-conta/">Minha conta</a></li><li><a href="https://brevemito.com/carrinho/">Carrinho</a></li><li><a href="https://brevemito.com/finalizar-compra/">Finalização de compra</a></li><li><a href="https://brevemito.com/minha-conta/downloads/">Downloads</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/sobre/">Sobre</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Sobre"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://brevemito.com/politica-de-cookies/">Política de Cookies</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/eventos/">Torneios de Xadrez</a><button type="button" class="abre" aria-expanded="false" aria-label="Mostrar submenu de Torneios de Xadrez"><svg class="sv" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div><ul class="sub"><li><a href="https://brevemito.com/olimpiada-de-xadrez-2026/">Moçambique na Olimpíada de Xadrez 2026</a></li><li><a href="https://brevemito.com/publicar-um-evento/">Publicar um evento</a></li></ul></li>
+      <li><div class="lin"><a href="https://brevemito.com/brevemito-magazine/">BREVEMITO Magazine</a></div></li>
+    </ul>
+  </nav>
+</aside>
 
 <section class="hero">
   <div class="wrap">
@@ -243,6 +331,15 @@
     </div>
   </section>
 
+  <aside class="pub" aria-label="Publicidade">
+    <a class="chessad" href="https://www.chess.com/membership?ref_id=24845802" target="_blank" rel="sponsored noopener noreferrer">
+      <span class="chessad-tag">Publicidade</span>
+      <span class="chessad-logo"><svg viewBox="0 0 384 512" fill="#fff" aria-hidden="true"><path d="m19 272.47 40.63 18.06a32 32 0 0024.88.47l12.78-5.12a32 32 0 0018.76-20.5l9.22-30.65a24 24 0 0112.55-15.65L159.94 208v50.33a48 48 0 01-26.53 42.94l-57.22 28.65A80 80 0 0032 401.48V416h319.86V224c0-106-85.92-192-191.92-192H12A12 12 0 000 44a16.9 16.9 0 001.79 7.58L16 80l-9 9a24 24 0 00-7 17v137.21a32 32 0 0019 29.26zM52 128a20 20 0 11-20 20 20 20 0 0120-20zm316 320H16a16 16 0 00-16 16v32a16 16 0 0016 16h352a16 16 0 0016-16v-32a16 16 0 00-16-16z"/></svg></span>
+      <span><b>Quer subir no ranking? <span>Treine com o Chess.com Premium.</span></b><small>Puzzles ilimitados, análise das suas partidas com IA e lições para todos os níveis.</small></span>
+      <span class="chessad-btn">Assinar Premium <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+  </aside>
+
   <section class="sec" id="info">
     <div class="duas">
       <div class="caixa">
@@ -262,6 +359,22 @@
       </div>
     </div>
   </section>
+
+  <aside class="pub" aria-label="Publicidade">
+    <span class="pub-rotulo">Brevemito</span>
+    <a class="pub-banner rot" href="https://whatsapp.com/channel/0029VbD9lut2Jl88G0igIL0O" target="_blank" rel="noopener" aria-label="Seguir o canal Brevemito no WhatsApp">
+      <picture>
+        <source media="(max-width: 700px)" srcset="https://brevemito.com/wp-content/uploads/2026/12/brevemito-canal-whatsapp-800x400-1.jpg">
+        <img src="https://brevemito.com/wp-content/uploads/2026/12/brevemito-canal-whatsapp-1200x300-1.jpg" alt="Canal Brevemito no WhatsApp: vagas e exames resolvidos, directo no teu WhatsApp. Seguir o canal, grátis." width="1200" height="300" loading="lazy">
+      </picture>
+    </a>
+    <a class="pub-banner rot" href="mailto:info@brevemito.com?subject=Publicidade%20no%20Brevemito" aria-label="Anunciar no Brevemito: enviar e-mail para info@brevemito.com" hidden>
+      <picture>
+        <source media="(max-width: 700px)" srcset="https://brevemito.com/wp-content/uploads/2026/12/brevemito-anuncie-aqui-800x400-1.jpg">
+        <img src="https://brevemito.com/wp-content/uploads/2026/12/brevemito-anuncie-aqui-1200x300-1.jpg" alt="Publicidade no Brevemito: este espaço pode ser do seu negócio. Chegue a estudantes, candidatos a emprego e profissionais em Moçambique. Contacto: info@brevemito.com" width="1200" height="300" loading="lazy">
+      </picture>
+    </a>
+  </aside>
 
   <section class="chamada">
     <div>
@@ -287,6 +400,28 @@
 </footer>
 
 <script>
+(function () {
+  var g = document.getElementById("gaveta"), f = document.getElementById("gaveta-fundo"), b = document.getElementById("abrir-menu");
+  function abrir(sim) {
+    g.hidden = !sim; f.hidden = !sim; b.setAttribute("aria-expanded", sim ? "true" : "false");
+    document.body.style.overflow = sim ? "hidden" : "";
+  }
+  b.addEventListener("click", function () { abrir(true); });
+  document.getElementById("fechar-menu").addEventListener("click", function () { abrir(false); });
+  f.addEventListener("click", function () { abrir(false); });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") abrir(false); });
+  [].forEach.call(document.querySelectorAll(".gaveta .abre"), function (x) {
+    x.addEventListener("click", function () {
+      var s = x.parentNode.nextElementSibling, aberto = s.classList.toggle("aberto");
+      x.setAttribute("aria-expanded", aberto ? "true" : "false");
+    });
+  });
+  var r = document.querySelectorAll(".pub-banner.rot");
+  if (r.length > 1) {
+    var k = Math.floor(Math.random() * r.length);
+    [].forEach.call(r, function (e, i) { e.hidden = i !== k; });
+  }
+})();
 (function () {
   var dados = null, cat = "todos", termo = "", limite = 20;
   var TIT = {FM:"Mestre FIDE",CM:"Candidato a Mestre",IM:"Mestre Internacional",GM:"Grande Mestre",WIM:"Mestre Internacional Feminina",WFM:"Mestre FIDE Feminina",WCM:"Candidata a Mestre Feminina",WGM:"Grande Mestre Feminina"};
